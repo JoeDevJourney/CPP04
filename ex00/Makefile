@@ -6,14 +6,16 @@
 #    By: jbrandt <jbrandt@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/08/05 14:23:18 by jbrandt           #+#    #+#              #
-#    Updated: 2025/08/05 15:56:02 by jbrandt          ###   ########.fr        #
+#    Updated: 2025/08/05 18:01:34 by jbrandt          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 SRC = main.cpp \
 Dog.cpp \
 Cat.cpp \
-main.cpp
+Animal.cpp \
+WrongAnimal.cpp \
+WrongCat.cpp
 OBJDIR = obj
 OBJ = $(addprefix $(OBJDIR)/, $(SRC:.cpp=.o))
 NAME = ex00
