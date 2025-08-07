@@ -6,7 +6,7 @@
 /*   By: jbrandt <jbrandt@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/05 14:23:08 by jbrandt           #+#    #+#             */
-/*   Updated: 2025/08/05 18:04:31 by jbrandt          ###   ########.fr       */
+/*   Updated: 2025/08/07 15:23:30 by jbrandt          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,8 +26,8 @@ int main()
 	std::cout << i->getType() << " " << std::endl;
 
 	i->makeSound(); //will output the cat sound!
-	j->makeSound();
-	meta->makeSound();
+	j->makeSound(); //will output the dog sound!
+	meta->makeSound(); //will output the animal sound!
 
 	delete meta;
 	delete j;
