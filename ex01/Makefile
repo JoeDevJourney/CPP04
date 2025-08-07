@@ -6,7 +6,7 @@
 #    By: jbrandt <jbrandt@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/08/05 14:23:18 by jbrandt           #+#    #+#              #
-#    Updated: 2025/08/05 18:38:32 by jbrandt          ###   ########.fr        #
+#    Updated: 2025/08/07 13:49:41 by jbrandt          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -19,7 +19,7 @@ WrongCat.cpp \
 Brain.cpp
 OBJDIR = obj
 OBJ = $(addprefix $(OBJDIR)/, $(SRC:.cpp=.o))
-NAME = ex00
+NAME = ex01
 
 COMPILER = c++
 FLAGS = -Wall -Wextra -Werror -std=c++17

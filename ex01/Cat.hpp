@@ -6,7 +6,7 @@
 /*   By: jbrandt <jbrandt@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/05 14:24:04 by jbrandt           #+#    #+#             */
-/*   Updated: 2025/08/05 17:07:16 by jbrandt          ###   ########.fr       */
+/*   Updated: 2025/08/07 13:04:14 by jbrandt          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,8 +16,12 @@
 #include <string>
 #include <iostream>
 #include "Animal.hpp"
+#include "Brain.hpp"
 
 class Cat : public Animal {
+private:
+	Brain* brain;
+
 public:
 	Cat();
 	Cat(const Cat& other);
@@ -25,6 +29,8 @@ public:
 	~Cat();
 
 	void makeSound() const;
+
+	Brain* getBrain() const;
 };
 
 #endif
